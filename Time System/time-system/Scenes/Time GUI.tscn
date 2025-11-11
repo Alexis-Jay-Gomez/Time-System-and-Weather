@@ -1,0 +1,78 @@
+[gd_scene load_steps=2 format=3 uid="uid://bg5m1xkksq4i2"]
+
+[ext_resource type="FontFile" uid="uid://cm0gmen55nk1o" path="res://Assets/fonts/Kenney Mini.ttf" id="1_1dae8"]
+
+[node name="Time System" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = -1069.0
+offset_bottom = -602.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Day Control" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 6.0
+offset_top = 3.0
+offset_right = 72.0
+offset_bottom = 21.0
+
+[node name="Day" type="Label" parent="Day Control"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = -2.0
+offset_right = 33.0
+offset_bottom = 18.0
+theme_override_fonts/font = ExtResource("1_1dae8")
+text = "Day"
+metadata/_edit_lock_ = true
+
+[node name="Counter" type="Label" parent="Day Control"]
+layout_mode = 0
+offset_left = 36.0
+offset_top = -2.0
+offset_right = 66.0
+offset_bottom = 18.0
+theme_override_fonts/font = ExtResource("1_1dae8")
+text = "999"
+metadata/_edit_lock_ = true
+
+[node name="Control2" type="Control" parent="."]
+anchors_preset = 0
+offset_left = 17.0
+offset_top = 21.0
+offset_right = 64.0
+offset_bottom = 41.0
+
+[node name="Hours" type="Label" parent="Control2"]
+layout_mode = 0
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 22.0
+offset_bottom = 19.0
+theme_override_fonts/font = ExtResource("1_1dae8")
+text = "24"
+metadata/_edit_lock_ = true
+
+[node name="Space" type="Label" parent="Control2"]
+layout_mode = 0
+offset_left = 22.0
+offset_top = -1.0
+offset_right = 26.0
+offset_bottom = 19.0
+theme_override_fonts/font = ExtResource("1_1dae8")
+text = ":"
+metadata/_edit_lock_ = true
+
+[node name="Minutes" type="Label" parent="Control2"]
+layout_mode = 0
+offset_left = 27.0
+offset_top = -1.0
+offset_right = 47.0
+offset_bottom = 19.0
+theme_override_fonts/font = ExtResource("1_1dae8")
+text = "59"
+metadata/_edit_lock_ = true
